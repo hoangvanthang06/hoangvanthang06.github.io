@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch Vụ Chuyển Nhà Trọ Hoàng Văn Thắng</title>
+    <style>
+        /* CSS co ban */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        /* phan header */
+        .header {
+            background-color: #2c5aa0;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 16px;
+        }
+
+        /*  */
+        .wrapper {
+            display: flex;
+            max-width: 1200px;
+            margin: 20px auto;
+            gap: 20px;
+            padding: 0 15px;
+        }
+
+        /* sidebar ben trai */
+        .sidebar {
+            width: 300px;
+            flex-shrink: 0;
+        }
+
+        .sidebar-box {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+        }
+
+        .sidebar-box h3 {
+            color: #2c5aa0;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2c5aa0;
+            padding-bottom: 8px;
+        }
+
+        .sidebar-box p {
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .sidebar-box ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar-box ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .sidebar-box ul li:last-child {
+            border-bottom: none;
+        }
+
+        /* noi dung chinh ben phai */
+        .main-content {
+            flex: 1;
+        }
+
+        .content-box {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+        }
+
+        .content-box h2 {
+            color: #2c5aa0;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        /* danh sach dich vu theo kieu list doc */
+        .dich-vu-item {
+            background-color: #f9f9f9;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #2c5aa0;
+        }
+
+        .dich-vu-item h3 {
+            color: #2c5aa0;
+            margin-bottom: 10px;
+        }
+
+        .dich-vu-item .gia {
+            color: #e74c3c;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .dich-vu-item ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .dich-vu-item li {
+            margin-bottom: 5px;
+        }
+
+        /* bang gia */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th {
+            background-color: #2c5aa0;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        /* form dat dich vu */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+
+        .form-group textarea {
+            height: 80px;
+            resize: vertical;
+        }
+
+        .btn-submit {
+            background-color: #2c5aa0;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .btn-submit:hover {
+            background-color: #1e3a6b;
+        }
+
+        /* footer */
+        .footer {
+            background-color: #2c5aa0;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* responsive cho man hinh nho */
+        @media (max-width: 768px) {
+            .wrapper {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Dịch Vụ Chuyển Nhà Trọ Hoàng Văn Thắng</h1>
+        <p>Uy tín - Nhanh chóng - Giá rẻ</p>
+    </div>
+
+    <div class="wrapper">
+        <div class="sidebar">
+            <div class="sidebar-box">
+                <h3>Liên Hệ Ngay</h3>
+                <p><strong>Hotline:</strong></p>
+                <p style="font-size: 18px; color: #e74c3c;">0912545236</p>
+                <p style="font-size: 18px; color: #e74c3c;">0912545236</p>
+                <p style="margin-top: 15px;"><strong>Email:</strong></p>
+                <p>dtc245200517@ictu.edu.vn</p>
+                <p style="margin-top: 15px;"><strong>Địa chỉ:</strong></p>
+                <p>CNTT K23G</p>
+            </div>
+
+            <div class="sidebar-box">
+                <h3>Giờ Làm Việc</h3>
+                <ul>
+                    <li>Thứ 2 - Thứ 6: 7h - 21h</li>
+                    <li>Thứ 7 - Chủ nhật: 7h - 22h</li>
+                    <li>Ngày lễ, Tết: Liên hệ</li>
+                    <li>Hỗ trợ 24/7</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-box">
+                <h3>Ưu Điểm</h3>
+                <ul>
+                    <li>✓ Đội ngũ chuyên nghiệp</li>
+                    <li>✓ Giá cả hợp lý</li>
+                    <li>✓ Bảo hiểm hàng hóa</li>
+                    <li>✓ Phục vụ nhanh chóng</li>
+                    <li>✓ Cam kết uy tín</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="content-box">
+                <h2>Giới Thiệu</h2>
+                <p>Chuyển Nhà Trọ Hoàng Văn Thắng là đơn vị chuyên cung cấp dịch vụ chuyển nhà, chuyển văn phòng, chuyển
+                    kho
+                    xưởng uy tín tại Hà Nội và các tỉnh lân cận. Với đội ngũ nhân viên chuyên nghiệp, xe tải đầy đủ các
+                    loại, chúng tôi cam kết mang đến cho quý khách hàng dịch vụ tốt nhất với giá cả hợp lý.</p>
+                <p style="margin-top: 10px;">Chúng tôi phục vụ 24/7, sẵn sàng hỗ trợ quý khách mọi lúc mọi nơi!</p>
+            </div>
+
+            <div class="content-box">
+                <h2>Các Dịch Vụ Của Chúng Tôi</h2>
+
+                <div class="dich-vu-item">
+                    <h3>Chuyển Nhà Trọ</h3>
+                    <p class="gia">Từ 300.000đ</p>
+                    <p>Dịch vụ chuyển nhà trọ, phòng trọ nhanh chóng, an toàn</p>
+                    <ul>
+                        <li>Bốc xếp đồ đạc cẩn thận</li>
+                        <li>Xe tải 500kg - 1 tấn</li>
+                        <li>Nhân viên chuyên nghiệp</li>
+                        <li>Bảo hiểm hàng hóa</li>
+                    </ul>
+                </div>
+
+                <div class="dich-vu-item">
+                    <h3>Chuyển Nhà Riêng</h3>
+                    <p class="gia">Từ 800.000đ</p>
+                    <p>Chuyển nhà riêng, căn hộ chung cư trọn gói</p>
+                    <ul>
+                        <li>Đóng gói đồ đạc miễn phí</li>
+                        <li>Xe tải 1.5 - 3.5 tấn</li>
+                        <li>Tháo lắp nội thất</li>
+                        <li>Vệ sinh sau chuyển</li>
+                    </ul>
+                </div>
+
+                <div class="dich-vu-item">
+                    <h3>Chuyển Văn Phòng</h3>
+                    <p class="gia">Từ 1.500.000đ</p>
+                    <p>Chuyển văn phòng, công ty nhanh gọn</p>
+                    <ul>
+                        <li>Lập kế hoạch chi tiết</li>
+                        <li>Xe tải lớn 5 - 10 tấn</li>
+                        <li>Đội ngũ đông người</li>
+                        <li>Chuyển ngoài giờ hành chính</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-box">
+                <h2>Bảng Giá Tham Khảo</h2>
+                <table>
+                    <tr>
+                        <th>Loại Xe</th>
+                        <th>Tải Trọng</th>
+                        <th>Giá Cước (trong nội thành)</th>
+                    </tr>
+                    <tr>
+                        <td>Xe tải nhỏ</td>
+                        <td>500kg</td>
+                        <td>300.000đ - 400.000đ</td>
+                    </tr>
+                    <tr>
+                        <td>Xe tải 1 tấn</td>
+                        <td>1 tấn</td>
+                        <td>450.000đ - 600.000đ</td>
+                    </tr>
+                    <tr>
+                        <td>Xe tải 1.5 tấn</td>
+                        <td>1.5 tấn</td>
+                        <td>700.000đ - 900.000đ</td>
+                    </tr>
+                    <tr>
+                        <td>Xe tải 3.5 tấn</td>
+                        <td>3.5 tấn</td>
+                        <td>1.200.000đ - 1.500.000đ</td>
+                    </tr>
+                    <tr>
+                        <td>Xe tải lớn</td>
+                        <td>5 - 10 tấn</td>
+                        <td>2.000.000đ - 3.500.000đ</td>
+                    </tr>
+                </table>
+                <p style="margin-top: 15px; font-style: italic;">* Giá có thể thay đổi tùy theo khoảng cách và khối
+                    lượng hàng hóa</p>
+            </div>
+
+            <div class="content-box">
+                <h2>Đặt Dịch Vụ</h2>
+                <form id="formDatDichVu">
+                    <div class="form-group">
+                        <label>Họ và tên:</label>
+                        <input type="text" id="hoTen" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Số điện thoại:</label>
+                        <input type="tel" id="soDienThoai" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Loại dịch vụ:</label>
+                        <select id="loaiDichVu" required>
+                            <option value="">-- Chọn dịch vụ --</option>
+                            <option value="Chuyển nhà trọ">Chuyển nhà trọ</option>
+                            <option value="Chuyển nhà riêng">Chuyển nhà riêng</option>
+                            <option value="Chuyển văn phòng">Chuyển văn phòng</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Địa chỉ đi:</label>
+                        <input type="text" id="diaChiDi" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Địa chỉ đến:</label>
+                        <input type="text" id="diaChiDen" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Ngày chuyển:</label>
+                        <input type="date" id="ngayChuyen" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Ghi chú:</label>
+                        <textarea id="ghiChu" placeholder="Nhập ghi chú nếu có..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Gửi Yêu Cầu</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Dịch Vụ Chuyển Nhà Trọ Hoàng Văn Thắng. Mọi quyền được bảo lưu.</p>
+    </div>
+
+    <script>
+        // xu ly form dat dich vu
+        var form = document.getElementById('formDatDichVu');
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // lay du lieu tu form
+            var hoTen = document.getElementById('hoTen').value;
+            var soDienThoai = document.getElementById('soDienThoai').value;
+            var loaiDichVu = document.getElementById('loaiDichVu').value;
+            var diaChiDi = document.getElementById('diaChiDi').value;
+            var diaChiDen = document.getElementById('diaChiDen').value;
+            var ngayChuyen = document.getElementById('ngayChuyen').value;
+            var ghiChu = document.getElementById('ghiChu').value;
+
+            // kiem tra du lieu
+            if (hoTen == '' || soDienThoai == '' || loaiDichVu == '' || diaChiDi == '' || diaChiDen == '' || ngayChuyen == '') {
+                alert('Vui lòng điền đầy đủ thông tin!');
+                return;
+            }
+
+            // hien thi thong bao
+            var thongBao = 'Cảm ơn bạn đã đặt dịch vụ!\n\n';
+            thongBao += 'Thông tin đặt dịch vụ:\n';
+            thongBao += '- Họ tên: ' + hoTen + '\n';
+            thongBao += '- Số điện thoại: ' + soDienThoai + '\n';
+            thongBao += '- Loại dịch vụ: ' + loaiDichVu + '\n';
+            thongBao += '- Từ: ' + diaChiDi + '\n';
+            thongBao += '- Đến: ' + diaChiDen + '\n';
+            thongBao += '- Ngày chuyển: ' + ngayChuyen + '\n';
+            if (ghiChu != '') {
+                thongBao += '- Ghi chú: ' + ghiChu + '\n';
+            }
+            thongBao += '\nChúng tôi sẽ liên hệ với bạn trong thời gian sớm nhất!';
+
+            alert(thongBao);
+
+            // reset form
+            form.reset();
+        });
+    </script>
+</body>
+
+</html>
